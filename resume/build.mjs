@@ -82,7 +82,6 @@ const resumes = [
           "คณะวิทยาศาสตร์",
           "สาขาวิชาเทคโนโลยีสารสนเทศ",
           "กลุ่มวิชาการจัดการเทคโนโลยีสารสนเทศ",
-          "หลักสูตรเทียบโอนจาก ปวส.",
           "2568 – ปัจจุบัน",
         ],
       },
@@ -165,7 +164,6 @@ const resumes = [
           "Faculty of Science",
           "Major: Information Technology",
           "Track: IT Management",
-          "Transfer program from Higher Vocational Certificate",
           "2025 – Present",
         ],
       },
@@ -248,8 +246,9 @@ const renderResume = (r) => `<!doctype html>
         ${r.education
           .map(
             (e) => `<div class="school">
-          <div class="school-name">${escape(e.school)} <span class="gpa">GPA ${e.gpa}</span></div>
+          <div class="school-name">${escape(e.school)}</div>
           <div class="degree">${escape(e.degree)}</div>
+          <div class="gpa">GPA ${e.gpa}</div>
           ${e.details.map((d) => `<div class="school-detail">${escape(d)}</div>`).join("")}
         </div>`,
           )
