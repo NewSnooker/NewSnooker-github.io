@@ -18,7 +18,7 @@ export function Education() {
               <h3 className="font-display text-[19px] font-semibold tracking-[-0.01em]">{item.degree}</h3>
               <p className="mt-1 text-[14px] text-muted">
                 {item.school}
-                {item.note ? ` · ${item.note}` : ""}
+                <span className="whitespace-nowrap"> · GPA {item.gpa}</span>
               </p>
               <p className="mt-3 text-[16px] leading-[1.8] text-muted">{item.details.join(" · ")}</p>
             </div>

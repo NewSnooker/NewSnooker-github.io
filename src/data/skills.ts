@@ -30,5 +30,4 @@ export const skillGroups: SkillGroup[] = [
     items: ["VS Code", "Git", "GitHub", "Docker", "Postman", "Swagger", "Vercel", "Render", "Supabase", "Azure", "Figma", "draw.io"],
   },
   { label: "ภาษาอื่น", items: ["Java", "C++"] },
-  { label: "กำลังศึกษา", items: ["Spring Boot", "Angular"] },
 ];
