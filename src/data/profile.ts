@@ -3,7 +3,7 @@ import type { Photo } from "@/components/PhotoAlbum";
 export const profile = {
   name: "ภานุวัฒน์ มะธิโต",
   nameEn: "Phanuwat Mathito",
-  role: "นักศึกษาฝึกงาน Software Developer",
+  role: "นักศึกษาฝึกงาน Full Stack Developer",
   location: "อุดรธานี",
   intro:
     "นักศึกษาหลักสูตรเทียบโอนจาก ปวส. สาขาวิชาเทคโนโลยีสารสนเทศ มหาวิทยาลัยราชภัฏอุดรธานี สนใจด้าน Software Development พัฒนาระบบตั้งแต่ออกแบบโครงสร้าง ฐานข้อมูล Frontend Backend นำขึ้นใช้งาน รวมถึงการบำรุงรักษาระบบ\nและพร้อมเรียนรู้สิ่งใหม่ๆ เสมอ",

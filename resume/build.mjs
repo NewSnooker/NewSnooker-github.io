@@ -30,7 +30,7 @@ const resumes = [
     lang: "th",
     title: "Resume - ภานุวัฒน์ มะธิโต",
     name: "นายภานุวัฒน์ มะธิโต",
-    role: "นักศึกษาฝึกงาน Software Developer (Programmer)",
+    role: "นักศึกษาฝึกงาน Full Stack Developer (Programmer)",
     period: "ช่วงฝึกงาน 1 เมษายน – 11 มิถุนายน 2570",
     location: "จ.อุดรธานี",
     headings: {
@@ -113,7 +113,7 @@ const resumes = [
     lang: "en",
     title: "Resume - Phanuwat Mathito",
     name: "Phanuwat Mathito",
-    role: "Software Developer (Programmer) Intern",
+    role: "Full Stack Developer (Programmer) Intern",
     period: "Internship period: April 1 – June 11, 2027",
     location: "Udon Thani, Thailand",
     headings: {
