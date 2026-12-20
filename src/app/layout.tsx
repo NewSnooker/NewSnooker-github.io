@@ -10,7 +10,7 @@ const anuphan = Anuphan({ variable: "--font-anuphan", subsets: ["thai"], weight:
 const siteUrl = "https://newsnooker.github.io";
 const title = `${profile.nameEn} | Portfolio`;
 const description =
-  "นักศึกษาไอที สายพัฒนาซอฟต์แวร์ รวมผลงานเว็บ มือถือ และงานออกแบบ AcneAI ระบบจัดการโปรเจกต์ ระบบห้องสมุด พร้อมเครื่องมือที่ใช้ และประสบการณ์ฝึกงาน";
+  "นักศึกษาไอที สาย Full Stack รวมผลงานเว็บ มือถือ และงานออกแบบ AcneAI ระบบจัดการโปรเจกต์ ระบบห้องสมุด พร้อมเครื่องมือที่ใช้ และประสบการณ์ฝึกงาน";
 
 export const metadata: Metadata = {
   // Needed so the relative image path below becomes the absolute URL that link previews require.

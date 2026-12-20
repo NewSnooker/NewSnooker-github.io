@@ -41,7 +41,7 @@ const resumes = [
       skills: "ทักษะ",
     },
     about:
-      "นักศึกษาหลักสูตรเทียบโอนจาก ปวส. สาขาวิชาเทคโนโลยีสารสนเทศ มหาวิทยาลัยราชภัฏอุดรธานี สนใจด้าน Software Development และการพัฒนาแอปพลิเคชันที่ใช้ AI ชอบลงมือพัฒนาระบบตั้งแต่ออกแบบโครงสร้าง ฐานข้อมูล Frontend และ Backend ไปจนถึง deploy ให้ทดลองใช้งานได้ มีประสบการณ์ทำโปรเจกต์ทั้งแบบทีมและเดี่ยว และพร้อมเรียนรู้สิ่งใหม่จากการฝึกงาน",
+      "นักศึกษาหลักสูตรเทียบโอนจาก ปวส. สาขาวิชาเทคโนโลยีสารสนเทศ มหาวิทยาลัยราชภัฏอุดรธานี สนใจด้าน Full Stack Development และการพัฒนา Web Application ชอบลงมือพัฒนาระบบตั้งแต่ออกแบบโครงสร้าง ฐานข้อมูล Frontend และ Backend ไปจนถึง deploy ให้ทดลองใช้งานได้ มีประสบการณ์ทำโปรเจกต์ทั้งแบบทีมและเดี่ยว และพร้อมเรียนรู้สิ่งใหม่จากการฝึกงาน",
     projects: [
       {
         title: "AcneAI – ระบบตรวจจับและจำแนกชนิดสิวจากภาพถ่ายใบหน้าด้วยเทคนิค Object Detection",
@@ -123,7 +123,7 @@ const resumes = [
       skills: "Skills",
     },
     about:
-      "Information Technology student at Udon Thani Rajabhat University in a transfer program from a Higher Vocational Certificate, interested in software development and AI-powered applications. I enjoy building systems hands-on, from designing the structure and database to the frontend and backend, and deploying them for trial use. I have worked on both team and individual projects, and I am ready to learn new things during my internship.",
+      "Information Technology student at Udon Thani Rajabhat University in a transfer program from a Higher Vocational Certificate, interested in full stack development and web applications. I enjoy building systems hands-on, from designing the structure and database to the frontend and backend, and deploying them for trial use. I have worked on both team and individual projects, and I am ready to learn new things during my internship.",
     projects: [
       {
         title: "AcneAI – Facial Acne Detection and Classification System Using Object Detection",
