@@ -6,7 +6,17 @@ export const profile = {
   role: "นักศึกษาฝึกงาน Full Stack Developer",
   location: "อุดรธานี",
   intro:
-    "นักศึกษาหลักสูตรเทียบโอนจาก ปวส. สาขาวิชาเทคโนโลยีสารสนเทศ มหาวิทยาลัยราชภัฏอุดรธานี สนใจด้าน Software Development พัฒนาระบบตั้งแต่ออกแบบโครงสร้าง ฐานข้อมูล Frontend Backend นำขึ้นใช้งาน รวมถึงการบำรุงรักษาระบบ\nและพร้อมเรียนรู้สิ่งใหม่ๆ เสมอ",
+    "นักศึกษาหลักสูตรเทียบโอนจาก ปวส. สาขาวิชาเทคโนโลยีสารสนเทศ มหาวิทยาลัยราชภัฏอุดรธานี สนใจด้าน Full Stack Development และการพัฒนา Web Application ตั้งแต่ออกแบบโครงสร้าง ฐานข้อมูล Frontend Backend นำขึ้นใช้งาน รวมถึงการบำรุงรักษาระบบ และพร้อมเรียนรู้สิ่งใหม่ๆ เสมอ",
+  // Phrases in the intro that should never break across lines.
+  introKeepTogether: [
+    "หลักสูตรเทียบโอนจาก ปวส.",
+    "สาขาวิชาเทคโนโลยีสารสนเทศ",
+    "มหาวิทยาลัยราชภัฏอุดรธานี",
+    "Full Stack Development",
+    "Web Application",
+    "นำขึ้นใช้งาน",
+    "การบำรุงรักษาระบบ",
+  ],
   internshipPeriod: "1 เมษายน – 11 มิถุนายน 2570",
   email: "nu0075533@gmail.com",
   phone: "065-576-7707",
@@ -79,7 +89,7 @@ export const experience: {
       { src: "/images/experience/grand-ats/truck.jpg", caption: "ขนส่งอุปกรณ์ไปยังสถานศึกษา" },
       { src: "/images/experience/grand-ats/training.jpg", caption: "เข้าร่วมอบรมพนักงานเรื่องกฎหมายในที่ทำงาน (พ.ร.บ.คอมพิวเตอร์)" },
       { src: "/images/experience/grand-ats/site-classroom.jpg", caption: "ติดตามผู้ดูแลการฝึกงานลงพื้นที่สถานศึกษา เพื่อดูห้องปฏิบัติการและรับฟังการหารือเรื่องงานบำรุงรักษาตามสัญญา" },
-      { src: "/images/experience/grand-ats/site-workshop.jpg", caption: "ลงพื้นที่ห้องปฏิบัติการช่างยนต์ของสถานศึกษาเดียวกัน ซึ่งเป็นอีกหนึ่งโครงการที่บริษัทรับผิดชอบ" },
+      { src: "/images/experience/grand-ats/certificate.jpg", caption: "หนังสือรับรองการฝึกประสบการณ์วิชาชีพจาก บริษัท แกรนด์ เอทีเอส จำกัด", alignTop: true },
     ],
   },
 ];

@@ -23,16 +23,22 @@ export function Hero() {
       <h1 className="mt-3 font-display text-[40px] font-semibold leading-[1.18] tracking-[-0.03em] sm:text-[54px]">
         นักศึกษาไอที
         <br />
-        <span className="text-faint">สายพัฒนาซอฟต์แวร์.</span>
+        <span className="text-faint">สาย Full Stack.</span>
       </h1>
 
       <div className="mt-7 flex flex-col gap-6 lg:flex-row lg:items-start lg:justify-between">
         <div className="max-w-[560px]">
-          {profile.intro.split("\n").map((line) => (
-            <p key={line} className="text-[16px] leading-[1.9] text-muted [&:not(:first-child)]:mt-1">
-              {line}
-            </p>
-          ))}
+          <p className="text-[16px] leading-[1.9] text-pretty text-muted">
+            {splitKeepTogether(profile.intro, profile.introKeepTogether).map((part, index) =>
+              index % 2 === 1 ? (
+                <span key={index} className="whitespace-nowrap">
+                  {part}
+                </span>
+              ) : (
+                part
+              ),
+            )}
+          </p>
           <p className="mt-4 flex items-center gap-2 text-[13px] text-muted">
             <MapPin className="size-3.5" aria-hidden />
             {profile.location}, ประเทศไทย · ฝึกงาน {profile.internshipPeriod}
@@ -69,3 +75,9 @@ export function Hero() {
     </section>
   );
 }
+
+const escapeRegExp = (text: string) => text.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+
+// Splits text so that every odd index is one of the given phrases.
+const splitKeepTogether = (text: string, phrases: string[]) =>
+  text.split(new RegExp(`(${phrases.map(escapeRegExp).join("|")})`));
