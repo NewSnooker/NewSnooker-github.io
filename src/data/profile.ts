@@ -6,7 +6,17 @@ export const profile = {
   role: "นักศึกษาฝึกงาน Full Stack Developer",
   location: "อุดรธานี",
   intro:
-    "นักศึกษาหลักสูตรเทียบโอนจาก ปวส. สาขาวิชาเทคโนโลยีสารสนเทศ มหาวิทยาลัยราชภัฏอุดรธานี สนใจด้าน Full Stack Development และการพัฒนา Web Application ตั้งแต่ออกแบบโครงสร้าง ฐานข้อมูล Frontend Backend นำขึ้นใช้งาน รวมถึงการบำรุงรักษาระบบ\nและพร้อมเรียนรู้สิ่งใหม่ๆ เสมอ",
+    "นักศึกษาหลักสูตรเทียบโอนจาก ปวส. สาขาวิชาเทคโนโลยีสารสนเทศ มหาวิทยาลัยราชภัฏอุดรธานี สนใจด้าน Full Stack Development และการพัฒนา Web Application ตั้งแต่ออกแบบโครงสร้าง ฐานข้อมูล Frontend Backend นำขึ้นใช้งาน รวมถึงการบำรุงรักษาระบบ และพร้อมเรียนรู้สิ่งใหม่ๆ เสมอ",
+  // Phrases in the intro that should never break across lines.
+  introKeepTogether: [
+    "หลักสูตรเทียบโอนจาก ปวส.",
+    "สาขาวิชาเทคโนโลยีสารสนเทศ",
+    "มหาวิทยาลัยราชภัฏอุดรธานี",
+    "Full Stack Development",
+    "Web Application",
+    "นำขึ้นใช้งาน",
+    "การบำรุงรักษาระบบ",
+  ],
   internshipPeriod: "1 เมษายน – 11 มิถุนายน 2570",
   email: "nu0075533@gmail.com",
   phone: "065-576-7707",
