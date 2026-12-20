@@ -64,7 +64,7 @@ export function Contact() {
               เริ่มจากการพูดคุยกัน<span className="text-accent">.</span>
             </h2>
             <p className="mt-3 text-[16px] text-muted">
-              กำลังหาที่ฝึกงาน Software Developer <span className="whitespace-nowrap">ช่วง {profile.internshipPeriod}</span>
+              กำลังหาที่ฝึกงาน Full Stack Developer <span className="whitespace-nowrap">ช่วง {profile.internshipPeriod}</span>
             </p>
           </div>
           <div className="flex shrink-0 flex-col items-start gap-3 md:items-center">

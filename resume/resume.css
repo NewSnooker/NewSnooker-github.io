@@ -1,0 +1,263 @@
+@font-face {
+  font-family: "Anuphan";
+  src: url("fonts/Anuphan.ttf") format("truetype");
+  font-weight: 100 700;
+}
+
+@page {
+  size: A4;
+  margin: 0;
+}
+
+:root {
+  --ink: #1f2328;
+  --muted: #5b6168;
+  --blue: #1d5fbf;
+  --rule: #d9dce0;
+  --side: #f1f3f5;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  background: #fff;
+}
+
+body {
+  font-family: "Anuphan", sans-serif;
+  color: var(--ink);
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+.page {
+  position: relative;
+  width: 210mm;
+  height: 297mm;
+  overflow: hidden;
+  padding: 0 36.9pt;
+}
+
+/* Header */
+.header {
+  position: relative;
+  height: 165pt;
+  border-bottom: 1pt solid var(--ink);
+  padding-top: 40pt;
+}
+
+.name {
+  font-size: 26pt;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.2pt;
+}
+
+.role {
+  margin-top: 4pt;
+  font-size: 11pt;
+  font-weight: 500;
+  color: var(--blue);
+  line-height: 1.4;
+}
+
+.period {
+  margin-top: 1.5pt;
+  font-size: 9.8pt;
+  line-height: 1.4;
+}
+
+.contact {
+  margin-top: 8pt;
+  font-size: 9pt;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.contact .sep {
+  color: #c3c7cc;
+  margin: 0 6pt;
+}
+
+.photo {
+  position: absolute;
+  top: 34pt;
+  right: 0;
+  width: 89pt;
+  height: 117pt;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 4pt;
+}
+
+/* Body columns */
+.body {
+  display: flex;
+  height: calc(297mm - 165pt - 29pt);
+}
+
+.main {
+  flex: none;
+  width: 317pt;
+  padding-top: 17pt;
+}
+
+.side {
+  margin-left: 17pt;
+  flex: none;
+  width: 188pt;
+  background: var(--side);
+  padding: 17pt 10pt 0 14.5pt;
+}
+
+.side h2 {
+  margin-right: 4.5pt;
+}
+
+.section + .section {
+  margin-top: 16pt;
+}
+
+.section h2 {
+  font-size: 12.5pt;
+  font-weight: 600;
+  color: var(--blue);
+  line-height: 1.4;
+  padding-bottom: 4.5pt;
+  border-bottom: 0.75pt solid var(--rule);
+  margin-bottom: 4.5pt;
+}
+
+.about {
+  font-size: 9.6pt;
+  line-height: 1.46;
+}
+
+/* Projects */
+.project + .project {
+  margin-top: 8.5pt;
+}
+
+.project-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 12pt;
+}
+
+.project-title {
+  font-size: 10.3pt;
+  font-weight: 600;
+  line-height: 1.43;
+}
+
+.year,
+.context {
+  font-size: 8.8pt;
+  color: var(--muted);
+  line-height: 1.45;
+}
+
+.year {
+  flex: none;
+  padding-top: 1.2pt;
+}
+
+.stack span {
+  white-space: nowrap;
+}
+
+.stack {
+  font-size: 8.6pt;
+  color: var(--muted);
+  line-height: 1.4;
+}
+
+.desc {
+  margin-top: 2pt;
+  font-size: 9.4pt;
+  line-height: 1.44;
+}
+
+/* Experience */
+.company {
+  font-size: 10.3pt;
+  font-weight: 600;
+  line-height: 1.45;
+}
+
+.tasks {
+  list-style: none;
+  margin-top: 1pt;
+}
+
+.tasks li {
+  position: relative;
+  padding-left: 11.4pt;
+  font-size: 9.3pt;
+  line-height: 1.45;
+}
+
+.tasks li::before {
+  content: "";
+  position: absolute;
+  left: 1.5pt;
+  top: 5.6pt;
+  width: 4.2pt;
+  height: 4.2pt;
+  border-radius: 50%;
+  background: var(--blue);
+}
+
+.tasks b {
+  font-weight: 600;
+}
+
+/* Sidebar */
+.school + .school {
+  margin-top: 8.5pt;
+}
+
+.school-name {
+  font-size: 10pt;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.gpa {
+  font-size: 8.8pt;
+  font-weight: 600;
+  color: var(--blue);
+  line-height: 1.45;
+}
+
+.degree {
+  font-size: 9.3pt;
+  font-weight: 600;
+  line-height: 1.45;
+}
+
+.school-detail {
+  font-size: 8.6pt;
+  color: var(--muted);
+  line-height: 1.48;
+}
+
+.skill + .skill {
+  margin-top: 5pt;
+}
+
+.skill-label {
+  font-size: 9.3pt;
+  font-weight: 600;
+  line-height: 1.45;
+}
+
+.skill-items {
+  font-size: 9pt;
+  line-height: 1.45;
+}
