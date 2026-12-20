@@ -4,7 +4,8 @@ import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import { ChevronLeft, ChevronRight, X } from "lucide-react";
 
-export type Photo = { src: string; caption: string };
+// alignTop: show the top of the image in the grid thumbnail (for tall images such as documents).
+export type Photo = { src: string; caption: string; alignTop?: boolean };
 
 // Thumbnail grid; a click opens the photo in a popup with previous / next.
 export function PhotoAlbum({ photos, title }: { photos: Photo[]; title: string }) {
@@ -59,7 +60,7 @@ export function PhotoAlbum({ photos, title }: { photos: Photo[]; title: string }
               aria-label={`ดูภาพ: ${photo.caption}`}
               className="block w-full overflow-hidden rounded-lg border border-border transition-opacity hover:opacity-85"
             >
-              <Image src={photo.src} alt={photo.caption} width={480} height={320} className="aspect-[3/2] w-full object-cover" />
+              <Image src={photo.src} alt={photo.caption} width={480} height={320} className={`aspect-[3/2] w-full object-cover ${photo.alignTop ? "object-top" : ""}`} />
             </button>
           </li>
         ))}
