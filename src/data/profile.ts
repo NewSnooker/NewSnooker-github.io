@@ -18,7 +18,7 @@ export const profile = {
     "การบำรุงรักษาระบบ",
   ],
   internshipPeriod: "1 เมษายน – 11 มิถุนายน 2570",
-  email: "nu0075533@gmail.com",
+  email: "phanuwat.mathito@gmail.com",
   phone: "065-576-7707",
   github: "https://github.com/NewSnooker",
   // Your own LINE link, e.g. "https://line.me/ti/p/xxxxxxxx". The LINE button shows once this is set.

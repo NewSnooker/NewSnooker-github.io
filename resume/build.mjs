@@ -14,7 +14,7 @@ const root = join(here, "..");
 
 const shared = {
   phone: "065-576-7707",
-  email: "nu0075533@gmail.com",
+  email: "phanuwat.mathito@gmail.com",
   github: "github.com/NewSnooker",
   portfolio: "newsnooker.github.io",
   stacks: {
