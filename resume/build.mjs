@@ -163,7 +163,7 @@ const resumes = [
         details: [
           "Faculty of Science",
           "Major: Information Technology",
-          "Track: IT Management",
+          "Concentration: Information Technology Management",
           "2025 – Present",
         ],
       },
