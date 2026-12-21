@@ -67,6 +67,7 @@ export function SiteHeader() {
           </nav>
           <a
             href="#contact"
+            data-track="header_contact_clicked"
             className="group flex items-center gap-2 rounded-md border border-border bg-surface px-3 py-2 text-[14px] transition-colors hover:border-faint"
           >
             ติดต่อ
