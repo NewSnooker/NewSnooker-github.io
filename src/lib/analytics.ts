@@ -3,7 +3,7 @@ import posthog from "posthog-js";
 // The project key is public by design: it can only send events, not read them.
 // Clicks on server-rendered links are tracked through data-track attributes (see instrumentation-client.ts);
 // track() covers events that happen in client components without a link to click.
-// Both come from the build environment: .env.local on your machine, a GitHub Actions variable for the live site.
+// Both come from the build environment: .env.local on your machine, a GitHub Actions secret for the live site.
 export const POSTHOG_KEY = process.env.NEXT_PUBLIC_POSTHOG_KEY || "";
 export const POSTHOG_HOST = process.env.NEXT_PUBLIC_POSTHOG_HOST || "https://eu.i.posthog.com";
 
