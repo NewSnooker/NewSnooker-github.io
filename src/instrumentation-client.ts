@@ -13,6 +13,10 @@ if (POSTHOG_KEY && !isLocal) {
       capture_pageview: true,
       capture_pageleave: true,
       autocapture: false,
+      // Off here as well, so turning them on in the PostHog dashboard cannot collect more than the privacy page says.
+      enable_heatmaps: false,
+      capture_dead_clicks: false,
+      capture_performance: false,
       disable_session_recording: true,
       disable_surveys: true,
       respect_dnt: true,
