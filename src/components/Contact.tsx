@@ -7,6 +7,7 @@ import { GithubIcon } from "./icons";
 const composeUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(profile.email)}`;
 
 type Channel = {
+  id: string;
   label: string;
   value: string;
   href: string;
@@ -16,6 +17,7 @@ type Channel = {
 
 const channels: Channel[] = [
   {
+    id: "email",
     label: "อีเมล",
     value: profile.email,
     href: composeUrl,
@@ -23,6 +25,7 @@ const channels: Channel[] = [
     external: true,
   },
   {
+    id: "phone",
     label: "โทรศัพท์",
     value: profile.phone,
     href: `tel:${profile.phone.replace(/-/g, "")}`,
@@ -31,6 +34,7 @@ const channels: Channel[] = [
   ...(profile.line
     ? [
         {
+          id: "line",
           label: "LINE",
           value: "เพิ่มเพื่อนใน LINE",
           href: profile.line,
@@ -40,6 +44,7 @@ const channels: Channel[] = [
       ]
     : []),
   {
+    id: "github",
     label: "GitHub",
     value: profile.github.replace("https://", ""),
     href: profile.github,
@@ -49,8 +54,8 @@ const channels: Channel[] = [
 ];
 
 const resumes = [
-  ...(profile.resumeUrl ? [{ href: profile.resumeUrl, label: "เรซูเม่", text: "ดาวน์โหลดเรซูเม่ภาษาไทย (PDF)" }] : []),
-  ...(profile.resumeUrlEn ? [{ href: profile.resumeUrlEn, label: "Resume", text: "Download Resume in English (PDF)" }] : []),
+  ...(profile.resumeUrl ? [{ href: profile.resumeUrl, lang: "th", label: "เรซูเม่", text: "ดาวน์โหลดเรซูเม่ภาษาไทย (PDF)" }] : []),
+  ...(profile.resumeUrlEn ? [{ href: profile.resumeUrlEn, lang: "en", label: "Resume", text: "Download Resume in English (PDF)" }] : []),
 ];
 
 export function Contact() {
@@ -72,6 +77,8 @@ export function Contact() {
               href={composeUrl}
               target="_blank"
               rel="noreferrer"
+              data-track="contact_clicked"
+              data-track-channel="email_button"
               className="group flex items-center gap-6 rounded-md bg-accent px-5 py-3 text-[16px] font-medium text-accent-ink transition-opacity hover:opacity-90"
             >
               ส่งอีเมล
@@ -92,6 +99,8 @@ export function Contact() {
             <li key={channel.label}>
               <a
                 href={channel.href}
+                data-track="contact_clicked"
+                data-track-channel={channel.id}
                 {...(channel.external ? { target: "_blank", rel: "noreferrer" } : {})}
                 className="group flex items-center gap-3 rounded-lg border border-border bg-surface px-4 py-3 dark:bg-surface-2 transition-colors hover:border-faint"
               >
@@ -114,6 +123,9 @@ export function Contact() {
               <a
                 href={resume.href}
                 download
+                data-track="resume_downloaded"
+                data-track-lang={resume.lang}
+                data-track-location="contact"
                 className="group flex items-center gap-3 rounded-lg border border-border bg-surface px-4 py-3 dark:bg-surface-2 transition-colors hover:border-faint"
               >
                 <span className="grid size-9 shrink-0 place-items-center rounded-md border border-border bg-surface">

@@ -16,6 +16,7 @@ import {
   type ProjectCategory,
   statusLabels,
 } from "@/data/projects";
+import { track } from "@/lib/analytics";
 import { GithubIcon } from "./icons";
 import { CategoryBadge } from "./CategoryBadge";
 import { ProjectCover } from "./ProjectCover";
@@ -164,6 +165,10 @@ export function Work() {
   const [filter, setFilter] = useState<Filter>("all");
   const [query, setQuery] = useState("");
   const [open, setOpen] = useState<Project | null>(null);
+  const openProject = (project: Project) => {
+    setOpen(project);
+    track({ name: "project_opened", props: { project: project.slug } });
+  };
   const [page, setPage] = useState(1);
   const [showMore, setShowMore] = useState(false);
   const moreRef = useRef<HTMLDivElement>(null);
@@ -201,7 +206,7 @@ export function Work() {
             <ProjectCard
               key={project.slug}
               project={project}
-              onOpen={setOpen}
+              onOpen={openProject}
             />
           ))}
         </div>
@@ -297,7 +302,7 @@ export function Work() {
                     <ProjectCard
                       key={project.slug}
                       project={project}
-                      onOpen={setOpen}
+                      onOpen={openProject}
                     />
                   ))}
                 </div>
