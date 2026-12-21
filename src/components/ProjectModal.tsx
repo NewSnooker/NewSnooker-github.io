@@ -78,6 +78,11 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
                     href={repo.url}
                     target="_blank"
                     rel="noreferrer"
+                    data-track="project_link_clicked"
+                    data-track-project={project.slug}
+                    data-track-type="repo"
+                    data-track-label={repo.label}
+                    data-track-location="modal"
                     className="flex items-center gap-2 rounded-md border border-border bg-surface px-3.5 py-2.5 text-[14px] font-medium transition-colors hover:border-faint hover:bg-surface-2"
                   >
                     <GithubIcon />
@@ -89,6 +94,11 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
                     href={project.demo}
                     target="_blank"
                     rel="noreferrer"
+                    data-track="project_link_clicked"
+                    data-track-project={project.slug}
+                    data-track-type="demo"
+                    data-track-label={project.demoLabel ?? "Live site"}
+                    data-track-location="modal"
                     className="flex items-center gap-2 rounded-md border border-accent bg-accent px-3.5 py-2.5 text-[14px] font-medium text-accent-ink transition-opacity hover:opacity-85"
                   >
                     {project.demoLabel ?? "Live site"}
@@ -101,6 +111,11 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
                     href={link.url}
                     target="_blank"
                     rel="noreferrer"
+                    data-track="project_link_clicked"
+                    data-track-project={project.slug}
+                    data-track-type="link"
+                    data-track-label={link.label}
+                    data-track-location="modal"
                     className="flex items-center gap-2 rounded-md border border-border bg-surface px-3.5 py-2.5 text-[14px] font-medium transition-colors hover:border-faint hover:bg-surface-2"
                   >
                     {link.label}

@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { profile } from "@/data/profile";
 
 const links = [
@@ -13,8 +14,13 @@ export function SiteFooter() {
     <footer className="band band-footer">
       <div className="mx-auto max-w-[1120px] px-4 sm:px-6 xl:px-0">
         <div className="flex flex-col gap-4 border-t border-border py-8 text-[13px] text-muted sm:flex-row sm:items-center sm:justify-between">
-          <p>
-            © {new Date().getFullYear()} {profile.nameEn}
+          <p className="flex flex-wrap items-center gap-x-5 gap-y-2">
+            <span>
+              © {new Date().getFullYear()} {profile.nameEn}
+            </span>
+            <Link href="/privacy/" className="underline-offset-4 hover:text-foreground hover:underline">
+              ความเป็นส่วนตัว
+            </Link>
           </p>
           <nav aria-label="ลิงก์ท้ายเว็บ">
             <ul className="flex flex-wrap gap-5">

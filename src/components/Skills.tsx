@@ -78,6 +78,7 @@ export function Skills() {
       <button
         type="button"
         onClick={() => setShowAll((value) => !value)}
+        data-track={showAll ? undefined : "skills_show_all"}
         aria-expanded={showAll}
         aria-controls="all-skills"
         className="mx-auto mt-6 flex items-center gap-2 rounded-md border border-border bg-surface px-4 py-2.5 text-[14px] transition-colors hover:border-faint hover:bg-surface-2"

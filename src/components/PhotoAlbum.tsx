@@ -57,6 +57,9 @@ export function PhotoAlbum({ photos, title }: { photos: Photo[]; title: string }
             <button
               type="button"
               onClick={() => setIndex(i)}
+              data-track="photo_viewed"
+              data-track-album={title}
+              data-track-photo={photo.src.split("/").pop()}
               aria-label={`ดูภาพ: ${photo.caption}`}
               className="block w-full overflow-hidden rounded-lg border border-border transition-opacity hover:opacity-85"
             >

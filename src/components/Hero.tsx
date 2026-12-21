@@ -45,7 +45,7 @@ export function Hero() {
           </p>
         </div>
         <div className="flex flex-wrap gap-2">
-          <a href={profile.github} target="_blank" rel="noreferrer" className={outlineButton}>
+          <a href={profile.github} target="_blank" rel="noreferrer" data-track="contact_clicked" data-track-channel="github_hero" className={outlineButton}>
             <span className="flex items-center gap-2.5">
               <GithubIcon />
               GitHub
@@ -53,7 +53,7 @@ export function Hero() {
             <ArrowUpRight className="size-3.5 text-muted transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" aria-hidden />
           </a>
           {profile.resumeUrl ? (
-            <a href={profile.resumeUrl} download className={outlineButton}>
+            <a href={profile.resumeUrl} download data-track="resume_downloaded" data-track-lang="th" data-track-location="hero" className={outlineButton}>
               <span className="flex items-center gap-2.5">
                 <FileText className="size-4" aria-hidden />
                 เรซูเม่ภาษาไทย (PDF)
@@ -62,7 +62,7 @@ export function Hero() {
             </a>
           ) : null}
           {profile.resumeUrlEn ? (
-            <a href={profile.resumeUrlEn} download className={outlineButton}>
+            <a href={profile.resumeUrlEn} download data-track="resume_downloaded" data-track-lang="en" data-track-location="hero" className={outlineButton}>
               <span className="flex items-center gap-2.5">
                 <FileText className="size-4" aria-hidden />
                 Resume in English (PDF)

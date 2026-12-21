@@ -16,6 +16,7 @@ import {
   type ProjectCategory,
   statusLabels,
 } from "@/data/projects";
+import { track } from "@/lib/analytics";
 import { GithubIcon } from "./icons";
 import { CategoryBadge } from "./CategoryBadge";
 import { ProjectCover } from "./ProjectCover";
@@ -115,6 +116,11 @@ function ProjectCard({ project, onOpen }: ProjectCardProps) {
             href={repo.url}
             target="_blank"
             rel="noreferrer"
+            data-track="project_link_clicked"
+            data-track-project={project.slug}
+            data-track-type="repo"
+            data-track-label={repo.label}
+            data-track-location="card"
             className="flex items-center gap-2 underline-offset-4 hover:underline"
           >
             <GithubIcon />
@@ -131,6 +137,11 @@ function ProjectCard({ project, onOpen }: ProjectCardProps) {
             href={project.demo}
             target="_blank"
             rel="noreferrer"
+            data-track="project_link_clicked"
+            data-track-project={project.slug}
+            data-track-type="demo"
+            data-track-label={project.demoLabel ?? "Live site"}
+            data-track-location="card"
             className="group/link flex items-center gap-2 underline-offset-4 hover:underline"
           >
             {project.demoLabel ?? "Live site"}
@@ -146,6 +157,11 @@ function ProjectCard({ project, onOpen }: ProjectCardProps) {
             href={link.url}
             target="_blank"
             rel="noreferrer"
+            data-track="project_link_clicked"
+            data-track-project={project.slug}
+            data-track-type="link"
+            data-track-label={link.label}
+            data-track-location="card"
             className="group/link flex items-center gap-2 underline-offset-4 hover:underline"
           >
             {link.label}
@@ -164,6 +180,10 @@ export function Work() {
   const [filter, setFilter] = useState<Filter>("all");
   const [query, setQuery] = useState("");
   const [open, setOpen] = useState<Project | null>(null);
+  const openProject = (project: Project) => {
+    setOpen(project);
+    track({ name: "project_opened", props: { project: project.slug } });
+  };
   const [page, setPage] = useState(1);
   const [showMore, setShowMore] = useState(false);
   const moreRef = useRef<HTMLDivElement>(null);
@@ -201,7 +221,7 @@ export function Work() {
             <ProjectCard
               key={project.slug}
               project={project}
-              onOpen={setOpen}
+              onOpen={openProject}
             />
           ))}
         </div>
@@ -213,6 +233,7 @@ export function Work() {
           <button
             type="button"
             onClick={() => setShowMore((value) => !value)}
+            data-track={showMore ? undefined : "work_more_opened"}
             aria-expanded={showMore}
             aria-controls="more-work"
             className="mx-auto flex items-center gap-2 rounded-md border border-border bg-surface px-4 py-2.5 text-[14px] transition-colors hover:border-faint hover:bg-surface-2"
@@ -243,6 +264,8 @@ export function Work() {
                       role="tab"
                       type="button"
                       aria-selected={selected}
+                      data-track="work_filtered"
+                      data-track-category={item}
                       onClick={() => {
                         setFilter(item);
                         setPage(1);
@@ -271,6 +294,10 @@ export function Work() {
                     setQuery(event.target.value);
                     setPage(1);
                   }}
+                  onBlur={() => {
+                    // Records only that a search happened, never the words typed.
+                    if (query.trim()) track({ name: "work_searched", props: {} });
+                  }}
                   placeholder="ค้นหาโปรเจกต์..."
                   className="w-full bg-transparent py-2 text-foreground placeholder:text-faint focus:outline-none focus-visible:outline-none [&::-webkit-search-cancel-button]:hidden"
                 />
@@ -297,7 +324,7 @@ export function Work() {
                     <ProjectCard
                       key={project.slug}
                       project={project}
-                      onOpen={setOpen}
+                      onOpen={openProject}
                     />
                   ))}
                 </div>

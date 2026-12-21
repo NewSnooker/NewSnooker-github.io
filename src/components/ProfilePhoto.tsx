@@ -15,6 +15,7 @@ export function ProfilePhoto({ src, alt }: { src: string; alt: string }) {
         type="button"
         onClick={() => dialogRef.current?.showModal()}
         aria-label="ดูรูปโปรไฟล์"
+        data-track="profile_photo_viewed"
         className="group overflow-hidden rounded-2xl border border-border transition-colors hover:border-faint"
       >
         <Image
