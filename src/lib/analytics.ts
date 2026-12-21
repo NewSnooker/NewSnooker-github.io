@@ -5,7 +5,7 @@ import posthog from "posthog-js";
 // track() covers events that happen in client components without a link to click.
 // Both come from the build environment: .env.local on your machine, a GitHub Actions secret for the live site.
 export const POSTHOG_KEY = process.env.NEXT_PUBLIC_POSTHOG_KEY || "";
-export const POSTHOG_HOST = process.env.NEXT_PUBLIC_POSTHOG_HOST || "https://eu.i.posthog.com";
+export const POSTHOG_HOST = process.env.NEXT_PUBLIC_POSTHOG_HOST || "https://us.i.posthog.com";
 
 type AnalyticsEvent =
   | { name: "project_opened"; props: { project: string } }
